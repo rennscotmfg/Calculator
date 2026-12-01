@@ -1,0 +1,78 @@
+* [Skip to Login](https://www.helicaltool.com/products/tool-details-81931#login-anchor)
+* [Skip to Content](https://www.helicaltool.com/products/tool-details-81931#content-anchor)
+* [Skip to Footer](https://www.helicaltool.com/products/tool-details-81931#footer-anchor)
+
+* 
+* 
+
+United States (EN)
+[Find a Distributor](https://www.helicaltool.com/find-a-distributor)
+[Login / Register](https://www.helicaltool.com/products/tool-details-81931#registerDropdown)
+OR[Find a Tool](https://www.helicaltool.com/find-a-tool)
+
+* [Products](https://www.helicaltool.com/products/tool-type)
+* [How to Buy](https://www.helicaltool.com/how-to-buy)
+* [Check Stock](https://www.helicaltool.com/check-stock)
+* [Build a Tool](https://www.helicaltool.com/build-a-custom-tool)
+* [Resources](https://www.helicaltool.com/resources)
+* [Contact](https://www.helicaltool.com/contact-us)
+
+Tool # 81931
+[6 Flute - Ball - Variable Pitch (Tplus), End Mills for Stainless Steels & High Temp Alloys](https://www.helicaltool.com/products/6-flute-ball-variable-pitch-tplus)
+TOOL # 81931
+
+* Cutter Diameter:0.5000" (1/2)
+* Shank Diameter:0.5000" (1/2)
+* Length of Cut:0.6250" (5/8)
+* Overall Length:2.5000" (2-1/2)
+* Flutes:6
+
+[see more dimensions](https://www.helicaltool.com/products/tool-details-81931#moreDimensions)
+
+* Tool #:81931
+* Quantity Available:250
+* Price:$178.70 USD
+
+ Add To Cart
+ Find a Distributor
+Resources
+Running Parameters
+[Open in Machining Advisor Pro](https://map.harveyperformance.com/#/tool/Helical/81931)
+[Download Speeds & Feeds PDF](https://harveyperformance.widen.net/content/0bkjmqfuoe/pdf/SF_HEV-6.pdf?u=d9orjt)
+SIM Files / Tool Libraries
+[Download DXF File](https://harveyperformance.widen.net/content/dykx6lghj3/original/Helical_81931.dxf?u=d9orjt&download=true)
+[Download STEP File](https://harveyperformance.widen.net/content/wp7acyozik/original/Helical_81931.STEP?u=d9orjt&download=true)
+[Get CAM Tool Library](https://www.harveyperformance.com/tool-libraries/)
+Other Resources
+[Customize this Tool](https://www.helicaltool.com/build-a-tool?type=endmillsball&tool=81931)
+OPTIMIZED FOR
+Operations
+Plunging
+3D Contouring
+High Efficiency Milling (HEM)
+Finishing
+Roughing
+Materials
+AluminumNon-Ferrous MetalCast IronSteelStainless SteelExotic MetalTitaniumPlasticWoodCompositesGraphiteHardened AlloysGreen (unfired)
+TOOL DIMENSIONS
+
+* Cutter Diameter0.5000" (1/2)
+* Shank Diameter0.5000" (1/2)
+* Length of Cut0.6250" (5/8)
+* Overall Length2.5000" (2-1/2)
+* Flutes6
+
+* CoatingTPLUS
+* ProfileBall
+* Catalog Page187, 296
+
+* Contact
+* +1 866 543 5422
+* [helicalsales@harveyperformance.com](mailto:helicalsales@harveyperformance.com)
+* helicaltech@harveyperformance.com
+* Helical Solutions LLC
+428 Newburyport Turnpike | Rowley, MA 01969
+
+* [Products](https://www.helicaltool.com/products/tool-type)
+© 2026
+Proud Member of the Harvey Performance Family
